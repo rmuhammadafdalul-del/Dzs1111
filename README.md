@@ -1,4 +1,4 @@
-# DZS Commission Bot V8.7.0 FINAL
+# DZS Commission Bot V8.15.0 FINAL
 
 Bot commission Discord berbasis Node.js 20, discord.js 14, dan SQLite. Target deploy: Railway, Render Background Worker, dan Pterodactyl.
 
